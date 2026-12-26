@@ -38,7 +38,7 @@
     "@actions/glob": "0.7.0"
   },
   "devDependencies": {
-    "@biomejs/biome": "2.6.10",
+    "@biomejs/biome": "2.6.11",
     "@rollup/plugin-commonjs": "29.1.1",
     "@rollup/plugin-json": "6.2.0",
     "@rollup/plugin-node-resolve": "16.1.0",
